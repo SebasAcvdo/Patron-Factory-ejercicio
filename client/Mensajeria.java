@@ -1,3 +1,7 @@
+package client;
+import factory.NotificacionFactory;
+import product.Notificacion;
+
 public class Mensajeria {
     NotificacionFactory factory;
 
